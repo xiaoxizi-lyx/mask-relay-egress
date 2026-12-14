@@ -8,7 +8,7 @@
 
 - `egress-ip-ranges.csv` 保留 [Apple 原始文件](https://mask-api.icloud.com/egress-ip-ranges.csv) 的全部字节，包括行序、空字段和换行符。Release 正文给出文件的 SHA-256。
 - 有变化时，正文按 IPv4 和 IPv6 统计变动，并列出网段及其前后位置。附件 `changes.csv` 提供完整明细。变化量过大时，正文会标明展示了多少条。
-- 首次归档建立基线。此后每天都有独立的 Release，即使内容完全相同。
+- [第一期（2026-12-15）](https://github.com/xiaoxizi-lyx/mask-relay-egress/releases/tag/2026-12-15) 与 [2026-12-13 的基线 CSV](https://github.com/xiaoxizi-lyx/mask-relay-egress/releases/download/2026-12-15/egress-ip-ranges-2026-12-13.csv) 对比，两份原件均收录在第一期。此后每天单独发布，即使内容没有变化。
 - [latest.json](latest.json) 记录最新归档日期、下载链接、字节数和校验值。历史 CSV 均保存在 Releases 中。
 
 下载指定日期的文件时，将链接中的日期替换为对应的 Release 标签即可。
