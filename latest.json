@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
-  "title": "2026-12-19 · 新增 9 · 移除 0 · 位置变化 0",
-  "published_at": "2026-12-18T21:11:28Z",
-  "release": "https://github.com/xiaoxizi-lyx/mask-relay-egress/releases/tag/2026-12-19",
-  "csv": "https://github.com/xiaoxizi-lyx/mask-relay-egress/releases/download/2026-12-19/egress-ip-ranges.csv",
+  "date": "2026-12-20",
+  "title": "2026-12-20 · 无变化",
+  "published_at": "2026-12-19T20:18:24Z",
+  "release": "https://github.com/xiaoxizi-lyx/mask-relay-egress/releases/tag/2026-12-20",
+  "csv": "https://github.com/xiaoxizi-lyx/mask-relay-egress/releases/download/2026-12-20/egress-ip-ranges.csv",
   "size": 12052300,
   "sha256": "19a3bdc1605756e86c479d989b41649be0d65419d45ed3f4d9a7488af676afe7"
 }
